@@ -8,6 +8,5 @@ The following games are included:
 
 4. Barry's Bouncing balls - click the bouncing balls to win.
 
-5.
 
 *All assets are provided by Packt

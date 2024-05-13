@@ -6,4 +6,8 @@ The following games are included:
 
 3. Santa Run - A runner game in which santa must jump infinite objects for a high score. 
 
+4. Bouncing balls - click the bouncing balls to win.
+
+5.
+
 *All assets are provided by Packt
